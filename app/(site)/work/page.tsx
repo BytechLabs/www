@@ -18,8 +18,11 @@ async function getWork() {
 }
 
 export const metadata = {
-    title: "Our Work | BytechLabs",
-    description: "Case studies in enterprise architecture, high-performance systems, and digital transformation.",
+    title: "Selected Work & Case Studies",
+    description: "Case studies in enterprise systems architecture, low-latency trading engines, edge telemetry pipelines, and digital transformation.",
+    alternates: {
+        canonical: "/work",
+    },
 };
 
 export default async function WorkPage() {

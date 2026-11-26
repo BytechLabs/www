@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import { Container } from "@/components/layout/Container";
+
+export const metadata: Metadata = {
+    title: "Terms of Service",
+    description: "Terms of Service governing access to and use of BytechLabs (bytechlabs.com).",
+    alternates: {
+        canonical: "/terms",
+    },
+};
 
 export default function TermsPage() {
     return (

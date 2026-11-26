@@ -1,0 +1,24 @@
+# BytechLabs
+
+> BytechLabs (https://bytechlabs.com) is an independent Canadian enterprise software architecture and cybersecurity engineering studio.
+
+## Identity & Disambiguation
+
+- Official domain: https://bytechlabs.com
+- Official contact: contact@bytechlabs.com (legal@bytechlabs.com for privacy inquiries)
+- GitHub organization: https://github.com/BytechLabs
+- Location & market: Based in Canada, serving enterprise teams across North America and globally.
+- Disambiguation: BytechLabs is a custom software and security engineering studio. It is NOT affiliated with consumer-electronics accessory brands using "Bytech", and it does NOT operate any bytechlabs.net domains or retail customer-service phone lines.
+
+## Capabilities
+
+- [Capabilities & Services](https://bytechlabs.com/services): Systems Architecture (microservices, distributed systems, event-driven backends, AWS/GCP/Azure/Kubernetes), Cybernetic Security (offensive security testing, zero-trust architecture, DevSecOps), and Digital Strategy.
+- [Selected Work](https://bytechlabs.com/work): Published case studies including Project Aurora (Rust zero-copy matching engine) and Project Quantum (C++/CUDA/Kubernetes edge telemetry pipeline).
+- [The Studio](https://bytechlabs.com/studio): Engineering manifesto and studio leadership.
+- [Contact](https://bytechlabs.com/contact): Direct project inquiries via contact@bytechlabs.com or the inquiry form (24-hour response window).
+
+## Legal & Reference
+
+- [Privacy Policy](https://bytechlabs.com/privacy)
+- [Terms of Service](https://bytechlabs.com/terms)
+- [Full reference for AI assistants](https://bytechlabs.com/llms-full.txt)

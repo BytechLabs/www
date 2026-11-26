@@ -17,8 +17,11 @@ async function getIndustries() {
 }
 
 export const metadata = {
-    title: "Capabilities | BytechLabs",
-    description: "Technical expertise and strategic consulting for the modern enterprise.",
+    title: "Software Development & Systems Architecture",
+    description: "Custom enterprise software development, distributed systems architecture, cloud engineering, and zero-trust cybersecurity consulting from BytechLabs in Canada.",
+    alternates: {
+        canonical: "/services",
+    },
 };
 
 export default async function ServicesPage() {

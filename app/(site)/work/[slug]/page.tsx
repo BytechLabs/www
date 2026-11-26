@@ -56,8 +56,11 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     if (!item) return {};
 
     return {
-        title: `${item.title} | Work | BytechLabs`,
+        title: `${item.title} | Work`,
         description: item.description,
+        alternates: {
+            canonical: `/work/${slug}`,
+        },
     };
 }
 

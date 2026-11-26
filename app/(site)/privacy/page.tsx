@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import { Container } from "@/components/layout/Container";
+
+export const metadata: Metadata = {
+    title: "Privacy Policy",
+    description: "Privacy Policy for BytechLabs (bytechlabs.com): data collection, contact form handling, and legal contact information.",
+    alternates: {
+        canonical: "/privacy",
+    },
+};
 
 export default function PrivacyPage() {
     return (

@@ -33,15 +33,22 @@ export function Footer() {
                         ))}
                     </div>
 
-                    {/* Socials */}
-                    <div className="flex gap-6">
-                        {["GH", "TW", "LI"].map((social) => (
+                    {/* Channels */}
+                    <div className="flex flex-wrap gap-3">
+                        {[
+                            { label: "GitHub", href: "https://github.com/BytechLabs", external: true, ariaLabel: "BytechLabs on GitHub" },
+                            { label: "Email", href: "mailto:contact@bytechlabs.com" },
+                            { label: "llms.txt", href: "/llms.txt" },
+                        ].map((channel) => (
                             <a
-                                key={social}
-                                href="#"
-                                className="w-8 h-8 rounded-full border border-[#333] flex items-center justify-center text-[10px] font-mono text-[#666] hover:border-[#8c7b64] hover:text-[#8c7b64] transition-colors"
+                                key={channel.label}
+                                href={channel.href}
+                                target={channel.external ? "_blank" : undefined}
+                                rel={channel.external ? "noopener noreferrer" : undefined}
+                                aria-label={channel.ariaLabel}
+                                className="px-3 h-8 rounded-full border border-[#333] flex items-center justify-center text-[10px] font-mono text-[#888] hover:border-[#8c7b64] hover:text-[#8c7b64] transition-colors"
                             >
-                                {social}
+                                {channel.label}
                             </a>
                         ))}
                     </div>

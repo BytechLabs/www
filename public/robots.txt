@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+Disallow: /keystatic
+Disallow: /api
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /keystatic
+Disallow: /api
+
+User-agent: GPTBot
+Allow: /
+Disallow: /keystatic
+Disallow: /api
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /keystatic
+Disallow: /api
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /keystatic
+Disallow: /api
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /keystatic
+Disallow: /api
+
+Sitemap: https://bytechlabs.com/sitemap.xml

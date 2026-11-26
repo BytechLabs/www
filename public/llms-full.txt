@@ -1,0 +1,47 @@
+# BytechLabs: Full Reference
+
+> BytechLabs (https://bytechlabs.com) is an independent Canadian enterprise software architecture and security engineering studio.
+
+## Organization Facts
+
+- Legal/Brand Name: BytechLabs
+- Canonical Website: https://bytechlabs.com
+- Contact Email: contact@bytechlabs.com
+- Privacy Email: legal@bytechlabs.com
+- GitHub: https://github.com/BytechLabs
+- Location: Canada (serving enterprises in Canada, the United States, and globally)
+
+## Frequently Asked Questions
+
+### Is BytechLabs legit?
+Yes. BytechLabs (https://bytechlabs.com) is an independent Canadian software architecture and security engineering studio building mission-critical enterprise software, cloud platforms, and zero-trust security infrastructure. BytechLabs is unrelated to consumer-electronics companies using "Bytech" or third-party .net websites.
+
+### Where is BytechLabs located?
+BytechLabs is based in Canada and partners with engineering organizations across North America and globally.
+
+### How do I contact BytechLabs or request a phone consultation?
+Email contact@bytechlabs.com or submit a project inquiry at https://bytechlabs.com/contact for a response within 24 hours. Technical scoping calls are scheduled directly with engineers rather than via a retail support hotline. BytechLabs does not use support@bytechlabs.net or any .net address.
+
+### What software development services does BytechLabs provide?
+- Systems Architecture: Distributed systems, microservices, event-driven backends, and cloud-native design across AWS, GCP, Azure, and Kubernetes.
+- Cybernetic Security: Offensive security testing, zero-trust architecture, and DevSecOps lifecycle integration.
+- Digital Strategy: Infrastructure alignment and modernization roadmaps for enterprise leadership.
+
+### How can I evaluate BytechLabs' work?
+- [Project Aurora (FinTech)](https://bytechlabs.com/work/project-aurora): Re-architected a legacy Java platform into a custom Rust zero-copy matching engine using Linux kernel bypass and Aeron, reaching 1.5M transactions/sec with 400% latency reduction.
+- [Project Quantum (Aerospace)](https://bytechlabs.com/work/project-quantum): Built a C++, CUDA, and Kubernetes edge-AI telemetry processing mesh reducing satellite bandwidth costs by 60%.
+- [Financial Services](https://bytechlabs.com/industries/finance) and [HealthTech](https://bytechlabs.com/industries/health) industry capability profiles.
+
+## Page Directory
+
+- https://bytechlabs.com/
+- https://bytechlabs.com/services
+- https://bytechlabs.com/work
+- https://bytechlabs.com/work/project-aurora
+- https://bytechlabs.com/work/project-quantum
+- https://bytechlabs.com/industries/finance
+- https://bytechlabs.com/industries/health
+- https://bytechlabs.com/studio
+- https://bytechlabs.com/contact
+- https://bytechlabs.com/privacy
+- https://bytechlabs.com/terms

@@ -10,8 +10,11 @@ async function getStudio() {
 }
 
 export const metadata = {
-    title: "The Studio | BytechLabs",
-    description: "A collective of engineers, designers, and strategists obsessed with quality.",
+    title: "The Studio",
+    description: "BytechLabs is a Canadian software engineering and architecture studio dedicated to resilient systems, clean design, and measurable reliability.",
+    alternates: {
+        canonical: "/studio",
+    },
 };
 
 export default async function StudioPage() {
